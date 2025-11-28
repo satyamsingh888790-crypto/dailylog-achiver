@@ -9,7 +9,7 @@
 # - Weekly compression on Sundays
 # - Email sending of the daily log
 # - Monthly summary tracking
-# Author: Aman Barnwal
+# Author: Satyam Singh
 # ======================================================
 
 # === Absolute paths (works with .bashrc + cron) ===
